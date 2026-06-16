@@ -1,0 +1,22 @@
+{
+  "site": {
+    "tagline": "Portfolio 2026"
+  },
+  "hero": {
+    "taglineHighlight": "React",
+    "freelanceNote": "Open to frontend, full-stack, and React developer opportunities.",
+    "availableLabel": "Available for opportunities",
+    "pills": ["React.js", "Node.js", "JavaScript", "Full-Stack"],
+    "specialistStat": { "value": "React + Node", "label": "Core Stack" }
+  },
+  "interstitial": {
+    "availabilityLabel": "Availability",
+    "basedInLabel": "Based in",
+    "statLabels": ["Internships", "Projects\nBuilt", "Tech\nStack"]
+  },
+  "footer": {
+    "eyebrow": "Available for frontend and full-stack opportunities",
+    "ctaLines": ["Crafting clean,", "responsive web apps"],
+    "ctaAccent": "beautifully."
+  }
+}

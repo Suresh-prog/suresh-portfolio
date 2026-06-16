@@ -1,0 +1,181 @@
+{
+  "name": {
+    "first": "Suresh",
+    "last": "N",
+    "full": "Suresh N"
+  },
+  "email": "sureshnagaraj0407@gmail.com",
+  "phone": "+91 6383376703",
+  "tagline": "Building responsive, user-centric web apps with React, Node.js, and modern front-end technologies.",
+  "description": "Results-driven Front-end Developer specialising in React, Node.js, and full-stack web development.",
+  "roles": {
+    "short": "Front-end Developer",
+    "detailed": "React Developer | Full-Stack Web Developer | UI/UX Enthusiast"
+  },
+  "location": {
+    "based": " India",
+    "availability": "Full Time / Remote"
+  },
+  "available": true,
+  "bio": "Results-driven Web Developer with a strong foundation in front-end and back-end technologies, specialising in building responsive, user-centric websites and web applications. Proficient in HTML, CSS, JavaScript, and modern frameworks such as React, with back-end experience in Node.js, PHP, and database management using MySQL. Passionate about clean code, intuitive user experiences, and continuously learning new tools.",
+  "stats": [
+    { "value": "3+", "label": "Internships" },
+    { "value": "4+", "label": "Projects Built" },
+    { "value": "React + Node", "label": "Core Stack" }
+  ],
+  "skills": [
+    "React.js",
+    "JavaScript",
+    "HTML5",
+    "CSS3",
+    "Node.js",
+    "PHP",
+    "MySQL",
+    "Python",
+    "Java",
+    "Git",
+    "UI/UX",
+    "REST APIs",
+    "Testing & Debugging",
+    "Virtualization"
+  ],
+  "experience": [
+    {
+      "id": 1,
+      "role": "Web Developer Intern",
+      "company": "Persevex",
+      "companyShort": "PERSEVEX",
+      "type": "Internship",
+      "location": "India",
+      "period": "Apr 2026",
+      "periodEnd": "May 2026",
+      "bullets": [
+        "Participated in code reviews, contributing to best practices and maintaining code quality standards.",
+        "Assisted in the design and implementation of user interfaces, ensuring an intuitive user experience.",
+        "Collaborated closely with senior developers to deliver production-ready UI components on schedule."
+      ],
+      "desc": "Frontend UI development, code reviews, and user interface design for web applications.",
+      "tech": ["HTML", "CSS", "JavaScript", "React", "Git"]
+    },
+    {
+      "id": 2,
+      "role": "Web Developer Intern",
+      "company": "MainCrafts Technology",
+      "companyShort": "MAINCRAFTS",
+      "type": "Internship",
+      "location": "India",
+      "period": "Dec 2025",
+      "periodEnd": "Mar 2026",
+      "bullets": [
+        "Developed responsive web applications using HTML, CSS, and JavaScript, enhancing user engagement.",
+        "Collaborated with team members to troubleshoot and resolve coding issues, improving project efficiency.",
+        "Contributed to building and testing key features for client-facing web platforms."
+      ],
+      "desc": "Responsive web application development, debugging, and team collaboration for client projects.",
+      "tech": ["HTML", "CSS", "JavaScript", "Responsive Design", "Debugging"]
+    },
+    {
+      "id": 3,
+      "role": "Web Developer Intern",
+      "company": "TechnoHacks Solution",
+      "companyShort": "TECHNOHACKS",
+      "type": "Internship",
+      "location": "India",
+      "period": "Nov 2025",
+      "periodEnd": "Dec 2025",
+      "bullets": [
+        "Developed and tested software applications using React and Python to enhance functionality and user experience.",
+        "Collaborated with team members to design user interfaces, improving application usability and engagement.",
+        "Gained hands-on experience with full-stack workflows using React on the frontend and Python on the backend."
+      ],
+      "desc": "Full-stack development with React and Python, UI design, and software testing.",
+      "tech": ["React", "Python", "UI Design", "Software Testing"]
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "Widgets & Gadgets",
+      "subtitle": "Digital Selling Platform",
+      "type": "Full-Stack",
+      "link": "#",
+      "image": "/assets/project-artgenio1.png",
+      "tech": ["PHP", "MySQL", "HTML", "CSS", "JavaScript"],
+      "desc": "A full-featured digital selling platform for widgets and gadgets, built with PHP and MySQL. Includes product listings, cart management, and a clean storefront UI designed for seamless user shopping experiences."
+    },
+    {
+      "id": 2,
+      "title": "AI Skill Analyzer",
+      "subtitle": "Future Readiness Tool",
+      "type": "AI / React",
+      "link": "#",
+      "image": "/assets/project-easyfolio1.png",
+      "tech": ["React.js", "Node.js", "AI Integration", "REST API"],
+      "desc": "An AI-Based Skill Obsolescence & Future Readiness Analyzer built with React.js and Node.js. Helps users evaluate their current skillset against future job market trends and get actionable upskilling recommendations."
+    },
+    {
+      "id": 3,
+      "title": "RecipeBox",
+      "subtitle": "Collaborative Recipe Sharing Platform",
+      "type": "Web App",
+      "link": "#",
+      "image": "/assets/project-artgenio1.png",
+      "tech": ["React.js", "Node.js", "MySQL", "REST API"],
+      "desc": "A collaborative recipe sharing platform where users can discover, create, and share recipes. Built with React.js and Node.js, featuring user authentication, recipe uploads, and a community-driven feed."
+    },
+    {
+      "id": 4,
+      "title": "Artisan's Corner",
+      "subtitle": "E-Commerce for Handmade Goods",
+      "type": "E-Commerce",
+      "link": "#",
+      "image": "/assets/project-easyfolio1.png",
+      "tech": ["React.js", "Node.js", "MySQL", "REST API"],
+      "desc": "An e-commerce platform built for artisans to showcase and sell handmade goods online. Developed with React.js and Node.js, with product management, cart, and checkout functionality."
+    }
+  ],
+  "publications": [
+    {
+      "id": 1,
+      "title": "Widgets & Gadgets Platform",
+      "platform": "Project",
+      "year": "2025",
+      "link": "#",
+      "desc": "A digital product selling platform built with PHP and MySQL, featuring full product catalogue management and a responsive storefront."
+    },
+    {
+      "id": 2,
+      "title": "AI Skill Obsolescence Analyzer",
+      "platform": "Project",
+      "year": "2026",
+      "link": "#",
+      "desc": "An AI-powered tool that analyses skill relevance against evolving tech trends, built with React.js and Node.js."
+    },
+    {
+      "id": 3,
+      "title": "RecipeBox App",
+      "platform": "Project",
+      "year": "2026",
+      "link": "#",
+      "desc": "A full-stack collaborative recipe sharing web app built with React.js and Node.js, with user accounts and community features."
+    },
+    {
+      "id": 4,
+      "title": "Artisan's Corner E-Commerce",
+      "platform": "Project",
+      "year": "2026",
+      "link": "#",
+      "desc": "A handmade goods marketplace developed with React.js and Node.js, supporting product listings, cart, and checkout flows."
+    }
+  ],
+  "certifications": [
+    { "title": "Cyber Security Analyst", "issuer": "Tata Forage", "year": "2025" },
+    { "title": "Automation Explorer Training", "issuer": "UIPath Academy", "year": "2024" },
+    { "title": "Data Visualization", "issuer": "Tata Forage", "year": "2025" }
+  ],
+  "socials": [
+    { "label": "LinkedIn", "href": "https://www.linkedin.com/in/suresh-n-6ab0a82a5" },
+    { "label": "GitHub",   "href": "https://github.com" },
+    { "label": "Instagram","href": "https://www.instagram.com" }
+  ]
+}
